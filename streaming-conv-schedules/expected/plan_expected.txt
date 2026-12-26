@@ -1,0 +1,1 @@
+Checked 1,080 row-bound and 180 final seed pairs, plus 25,920 final placements.

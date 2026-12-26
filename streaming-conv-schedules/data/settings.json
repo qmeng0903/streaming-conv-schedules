@@ -1,0 +1,72 @@
+{
+  "python": "3.12.3",
+  "torch": "2.12.1+cu130",
+  "cuda": "13.0",
+  "cudnn": 92000,
+  "triton": "3.7.1",
+  "tf32": false,
+  "cudnn_benchmark": false,
+  "bf16_reduced_precision_reduction": false,
+  "dtype": "torch.bfloat16",
+  "device": {
+    "model": "NVIDIA H800",
+    "sm": [
+      9,
+      0
+    ],
+    "driver": [
+      "550.163.01"
+    ]
+  },
+  "kernel_sha256": {
+    "fused.py": "1476fb2ca40170d3de46f47ee9f3363d5df1f7030b7de1788b75c3bada264c58",
+    "mask.py": "db06f73d7b0968cf02fad85da87b0c79967476904299019e7106d467acfd195f",
+    "mech.py": "782523c4852410d0d161344b62647e6a6fb5fcedccfe43821cdc379e7da69258"
+  },
+  "panels": {
+    "pilot": {
+      "graph12": [
+        14,
+        108
+      ]
+    },
+    "transfer": {
+      "graph12": [
+        8,
+        120
+      ]
+    },
+    "diagnostic": {
+      "graph12": [
+        12,
+        120
+      ]
+    },
+    "row": {
+      "graph12": [
+        8,
+        120
+      ]
+    },
+    "final": {
+      "graph12": [
+        12,
+        120
+      ],
+      "sync": [
+        12,
+        24
+      ]
+    }
+  },
+  "panel_units": [
+    "rounds_per_session_and_method",
+    "steps_per_round"
+  ],
+  "warmup_steps": {
+    "graph12": 24,
+    "sync": 16
+  },
+  "clock_lock_by_launcher": false,
+  "sessions_per_panel": 5
+}

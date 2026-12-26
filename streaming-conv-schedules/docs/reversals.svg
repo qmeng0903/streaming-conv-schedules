@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 388" width="1000" height="388" role="img" aria-labelledby="title desc">
+<title id="title">Kernel ranking by batch size before and after tuning</title>
+<desc id="desc">The original pair favors projected state at all twelve pooled batch sizes. The tuned pair favors direct history. Bars span ten observations per marker.</desc>
+<rect width="1000" height="388" rx="10" fill="#f7fafc"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#1c304a">
+<text x="27" y="33" font-size="21" font-weight="bold">Which kernel is faster?</text>
+<text x="27" y="58" font-size="15">Projected gain (%) on the held-out four-tap layers</text>
+<circle cx="670" cy="37" r="6" fill="#116591"/>
+<text x="685" y="42" font-size="16">Original pair</text>
+<rect x="820" y="31" width="12" height="12" fill="#ba4a18"/>
+<text x="843" y="42" font-size="16">Tuned pair</text>
+<path d="M 62 88.5 H 979" stroke="#d7e1e7" stroke-width="1"/>
+<text x="48" y="93.5" text-anchor="end" font-size="14">15</text>
+<path d="M 62 119.0 H 979" stroke="#d7e1e7" stroke-width="1"/>
+<text x="48" y="124.0" text-anchor="end" font-size="14">10</text>
+<path d="M 62 149.5 H 979" stroke="#d7e1e7" stroke-width="1"/>
+<text x="48" y="154.5" text-anchor="end" font-size="14">5</text>
+<path d="M 62 180.0 H 979" stroke="#697e91" stroke-width="1.8"/>
+<text x="48" y="185.0" text-anchor="end" font-size="14">0</text>
+<path d="M 62 210.5 H 979" stroke="#d7e1e7" stroke-width="1"/>
+<text x="48" y="215.5" text-anchor="end" font-size="14">-5</text>
+<path d="M 62 241.0 H 979" stroke="#d7e1e7" stroke-width="1"/>
+<text x="48" y="246.0" text-anchor="end" font-size="14">-10</text>
+<path d="M 62 271.5 H 979" stroke="#d7e1e7" stroke-width="1"/>
+<text x="48" y="276.5" text-anchor="end" font-size="14">-15</text>
+<path d="M 62 302.0 H 979" stroke="#d7e1e7" stroke-width="1"/>
+<text x="48" y="307.0" text-anchor="end" font-size="14">-20</text>
+<text x="101" y="327" text-anchor="middle" font-size="15">1</text>
+<path d="M93 91.80 V116.19 M88 91.80 h10 M88 116.19 h10" stroke="#116591" stroke-width="2"/>
+<circle cx="93" cy="103.98" r="5.8" fill="#116591"/>
+<path d="M109 215.23 V240.36 M104 215.23 h10 M104 240.36 h10" stroke="#ba4a18" stroke-width="2"/>
+<rect x="103.5" y="225.36" width="11" height="11" fill="#ba4a18"/>
+<text x="177" y="327" text-anchor="middle" font-size="15">2</text>
+<path d="M169 101.25 V116.88 M164 101.25 h10 M164 116.88 h10" stroke="#116591" stroke-width="2"/>
+<circle cx="169" cy="106.79" r="5.8" fill="#116591"/>
+<path d="M185 221.11 V243.86 M180 221.11 h10 M180 243.86 h10" stroke="#ba4a18" stroke-width="2"/>
+<rect x="179.5" y="228.26" width="11" height="11" fill="#ba4a18"/>
+<text x="253" y="327" text-anchor="middle" font-size="15">4</text>
+<path d="M245 96.82 V110.34 M240 96.82 h10 M240 110.34 h10" stroke="#116591" stroke-width="2"/>
+<circle cx="245" cy="102.84" r="5.8" fill="#116591"/>
+<path d="M261 225.76 V235.52 M256 225.76 h10 M256 235.52 h10" stroke="#ba4a18" stroke-width="2"/>
+<rect x="255.5" y="227.52" width="11" height="11" fill="#ba4a18"/>
+<text x="329" y="327" text-anchor="middle" font-size="15">8</text>
+<path d="M321 103.71 V117.29 M316 103.71 h10 M316 117.29 h10" stroke="#116591" stroke-width="2"/>
+<circle cx="321" cy="109.92" r="5.8" fill="#116591"/>
+<path d="M337 214.66 V234.16 M332 214.66 h10 M332 234.16 h10" stroke="#ba4a18" stroke-width="2"/>
+<rect x="331.5" y="219.52" width="11" height="11" fill="#ba4a18"/>
+<text x="405" y="327" text-anchor="middle" font-size="15">9</text>
+<path d="M397 168.45 V182.57 M392 168.45 h10 M392 182.57 h10" stroke="#116591" stroke-width="2"/>
+<circle cx="397" cy="174.67" r="5.8" fill="#116591"/>
+<path d="M413 266.70 V280.51 M408 266.70 h10 M408 280.51 h10" stroke="#ba4a18" stroke-width="2"/>
+<rect x="407.5" y="272.90" width="11" height="11" fill="#ba4a18"/>
+<text x="481" y="327" text-anchor="middle" font-size="15">12</text>
+<path d="M473 168.25 V178.07 M468 168.25 h10 M468 178.07 h10" stroke="#116591" stroke-width="2"/>
+<circle cx="473" cy="170.68" r="5.8" fill="#116591"/>
+<path d="M489 258.44 V279.87 M484 258.44 h10 M484 279.87 h10" stroke="#ba4a18" stroke-width="2"/>
+<rect x="483.5" y="269.29" width="11" height="11" fill="#ba4a18"/>
+<text x="557" y="327" text-anchor="middle" font-size="15">15</text>
+<path d="M549 166.32 V183.26 M544 166.32 h10 M544 183.26 h10" stroke="#116591" stroke-width="2"/>
+<circle cx="549" cy="171.32" r="5.8" fill="#116591"/>
+<path d="M565 252.72 V273.64 M560 252.72 h10 M560 273.64 h10" stroke="#ba4a18" stroke-width="2"/>
+<rect x="559.5" y="261.27" width="11" height="11" fill="#ba4a18"/>
+<text x="633" y="327" text-anchor="middle" font-size="15">16</text>
+<path d="M625 131.15 V143.18 M620 131.15 h10 M620 143.18 h10" stroke="#116591" stroke-width="2"/>
+<circle cx="625" cy="139.17" r="5.8" fill="#116591"/>
+<path d="M641 232.45 V247.69 M636 232.45 h10 M636 247.69 h10" stroke="#ba4a18" stroke-width="2"/>
+<rect x="635.5" y="235.61" width="11" height="11" fill="#ba4a18"/>
+<text x="709" y="327" text-anchor="middle" font-size="15">17</text>
+<path d="M701 163.68 V182.74 M696 163.68 h10 M696 182.74 h10" stroke="#116591" stroke-width="2"/>
+<circle cx="701" cy="171.09" r="5.8" fill="#116591"/>
+<path d="M717 254.75 V280.78 M712 254.75 h10 M712 280.78 h10" stroke="#ba4a18" stroke-width="2"/>
+<rect x="711.5" y="260.33" width="11" height="11" fill="#ba4a18"/>
+<text x="785" y="327" text-anchor="middle" font-size="15">32</text>
+<path d="M777 125.53 V136.32 M772 125.53 h10 M772 136.32 h10" stroke="#116591" stroke-width="2"/>
+<circle cx="777" cy="132.15" r="5.8" fill="#116591"/>
+<path d="M793 238.50 V252.38 M788 238.50 h10 M788 252.38 h10" stroke="#ba4a18" stroke-width="2"/>
+<rect x="787.5" y="239.38" width="11" height="11" fill="#ba4a18"/>
+<text x="861" y="327" text-anchor="middle" font-size="15">33</text>
+<path d="M853 160.94 V184.10 M848 160.94 h10 M848 184.10 h10" stroke="#116591" stroke-width="2"/>
+<circle cx="853" cy="176.41" r="5.8" fill="#116591"/>
+<path d="M869 240.65 V281.21 M864 240.65 h10 M864 281.21 h10" stroke="#ba4a18" stroke-width="2"/>
+<rect x="863.5" y="257.82" width="11" height="11" fill="#ba4a18"/>
+<text x="937" y="327" text-anchor="middle" font-size="15">40</text>
+<path d="M929 159.70 V178.97 M924 159.70 h10 M924 178.97 h10" stroke="#116591" stroke-width="2"/>
+<circle cx="929" cy="175.74" r="5.8" fill="#116591"/>
+<path d="M945 238.36 V276.49 M940 238.36 h10 M940 276.49 h10" stroke="#ba4a18" stroke-width="2"/>
+<rect x="939.5" y="257.47" width="11" height="11" fill="#ba4a18"/>
+<text x="520" y="354" text-anchor="middle" font-size="16" font-weight="bold">Batch size</text>
+<text x="520" y="377" text-anchor="middle" font-size="14">Points show medians. Bars span the minimum to maximum over two channel counts and five sessions.</text>
+</g>
+</svg>

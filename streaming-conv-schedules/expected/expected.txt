@@ -1,0 +1,12 @@
+H=64 n=40 P wins (constant, runtime)=40, 0 P-to-D reversals=40 median P gains (%)=7.926063, -6.131014
+H=32 n=40 P wins (constant, runtime)=0, 0 P-to-D reversals=0 median P gains (%)=-8.168074, -8.017301
+panel,K,C,policy,estimate_pct,empirical_p95_pct,positive_of_3125,max_pct
+final,3,1344,original,4.022420,4.216775,3125,4.555012
+final,3,1344,tuned,0.000000,0.000000,0,0.000000
+final,3,2688,original,3.905162,4.105330,3125,4.393202
+final,3,2688,tuned,0.000000,0.000000,0,0.000000
+final,4,1344,original,0.000000,0.177534,323,0.639337
+final,4,1344,tuned,0.000000,0.000000,0,0.000000
+final,4,2688,original,0.000000,0.000000,63,0.433392
+final,4,2688,tuned,0.000000,0.000000,0,0.000000
+diagnostic,4,3584,reselect,0.000000,0.600935,687,1.646566

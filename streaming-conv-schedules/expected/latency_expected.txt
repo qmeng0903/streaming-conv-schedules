@@ -1,0 +1,91 @@
+Within-session statistic: median
+fold held_C=1024 training_pairs=110 D=d_w4 P=p_late
+fold held_C=1792 training_pairs=110 D=d_w4 P=p_late
+fold held_C=3584 training_pairs=110 D=d_w4 P=p_late
+row H=64 n=40 static_P_wins=40 runtime_P_wins=0 P_to_D=40
+row H=32 n=40 static_P_wins=0 runtime_P_wins=0 P_to_D=0
+final graph12
+four-tap P-to-D reversals by median paired gain=24/24 every_session=17/24
+policy,hits_of_180,strict_D_wins,selected_us,oracle_us,excess_pct
+original_rule,172,48,557.510401,557.417734,0.016624
+tuned_rule,40,180,527.694934,481.808133,9.523874
+tuned_D_only,180,180,481.808133,481.808133,0.000000
+K,C,pair,estimate_pct,p95_pct,positive_of_3125
+3,1344,original,4.022420,4.216775,3125
+3,1344,tuned,0.000000,0.000000,0
+3,2688,original,3.905162,4.105330,3125
+3,2688,tuned,0.000000,0.000000,0
+4,1344,original,0.000000,0.177534,323
+4,1344,tuned,0.000000,0.000000,0
+4,2688,original,0.000000,0.000000,63
+4,2688,tuned,0.000000,0.000000,0
+final sync
+four-tap P-to-D reversals by median paired gain=20/24 every_session=10/24
+policy,hits_of_180,strict_D_wins,selected_us,oracle_us,excess_pct
+original_rule,150,64,3948.134542,3944.097667,0.102352
+tuned_rule,40,180,3946.207792,3871.832812,1.920924
+tuned_D_only,180,180,3871.832812,3871.832812,0.000000
+K,C,pair,estimate_pct,p95_pct,positive_of_3125
+3,1344,original,0.723708,0.834480,3125
+3,1344,tuned,0.000000,0.000000,0
+3,2688,original,0.616888,0.750663,3125
+3,2688,tuned,0.000000,0.000000,0
+4,1344,original,0.078649,0.543022,2894
+4,1344,tuned,0.000000,0.000000,0
+4,2688,original,0.214130,0.678430,3114
+4,2688,tuned,0.000000,0.000000,0
+additional graph12 controls
+K,C,pair,estimate_pct,p95_pct,positive_of_3125
+3,1792,original,3.589795,3.907070,3125
+3,1792,tuned,0.000000,0.000000,0
+4,3584,tuned,1.194960,1.568524,3125
+4,3584,reselect,0.000000,0.600935,687
+
+Within-session statistic: arithmetic mean
+fold held_C=1024 training_pairs=110 D=d_w4 P=p_late
+fold held_C=1792 training_pairs=110 D=d_w4 P=p_late
+fold held_C=3584 training_pairs=110 D=d_w4 P=p_late
+row H=64 n=40 static_P_wins=40 runtime_P_wins=0 P_to_D=40
+row H=32 n=40 static_P_wins=0 runtime_P_wins=0 P_to_D=0
+final graph12
+four-tap P-to-D reversals by median paired gain=24/24 every_session=17/24
+policy,hits_of_180,strict_D_wins,selected_us,oracle_us,excess_pct
+original_rule,171,49,557.514155,557.412600,0.018219
+tuned_rule,40,180,527.718289,481.802200,9.530070
+tuned_D_only,180,180,481.802200,481.802200,0.000000
+K,C,pair,estimate_pct,p95_pct,positive_of_3125
+3,1344,original,4.039356,4.217892,3125
+3,1344,tuned,0.000000,0.000000,0
+3,2688,original,3.931939,4.151203,3125
+3,2688,tuned,0.000000,0.000000,0
+4,1344,original,0.000000,0.197594,353
+4,1344,tuned,0.000000,0.000000,0
+4,2688,original,0.000000,0.000000,63
+4,2688,tuned,0.000000,0.000000,0
+final sync
+four-tap P-to-D reversals by median paired gain=21/24 every_session=10/24
+policy,hits_of_180,strict_D_wins,selected_us,oracle_us,excess_pct
+original_rule,152,60,3959.875080,3956.851642,0.076410
+tuned_rule,41,177,3996.697681,3884.021413,2.901021
+tuned_D_only,177,177,3903.304160,3884.021413,0.496463
+K,C,pair,estimate_pct,p95_pct,positive_of_3125
+3,1344,original,0.731683,0.819050,3125
+3,1344,tuned,2.275090,2.576299,2101
+3,2688,original,0.726071,0.906169,3125
+3,2688,tuned,0.000000,0.000000,0
+4,1344,original,0.052206,0.416941,2675
+4,1344,tuned,0.000000,0.000000,1
+4,2688,original,0.145302,0.718947,3054
+4,2688,tuned,0.000000,0.000000,21
+additional graph12 controls
+K,C,pair,estimate_pct,p95_pct,positive_of_3125
+3,1792,original,3.591007,3.897456,3125
+3,1792,tuned,0.000000,0.000000,0
+4,3584,tuned,1.222373,1.603472,3125
+4,3584,reselect,0.000000,0.635270,687
+
+Final sync example: K=3 C=1344 H=64 B=2 session=4
+d_w4 rounds_us 28.776333 28.969167 28.536833 28.204208 28.264792 28.517167 28.137417 28.517417 269.992042 28.203417 28.842167 28.873042
+median_us=28.527125 mean_us=48.652833
+p_late rounds_us 29.847917 29.297542 29.337250 29.699875 29.412500 29.915250 30.117042 29.596458 29.316125 29.526875 29.787333 29.510542
+median_us=29.561667 mean_us=29.613726

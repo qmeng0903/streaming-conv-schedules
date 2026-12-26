@@ -1,0 +1,43 @@
+Section IV-A. Initial rule: P for K=4, H=64
+pilot hits=338/340 misclassified_shapes=0/68 three_tap_H64_B_multiple_of_16=0
+transfer hits=1249/1350 misclassified_shapes=18/270 three_tap_H64_B_multiple_of_16=12
+Table I. D_gain_pct P_gain_pct P_wins
+direct/projected 0.000000 0.000000 147/165
+d_w4/p_w4 16.055541 2.545282 0/165
+d_t32/p_t32 1.920437 -16.933648 0/165
+d_t32w4/p_t32w4 6.975946 -4.208536 1/165
+d_late/p_late 14.337002 4.574724 17/165
+Fig. 1. rows D_saved_us P_saved_us D_larger P_larger
+16 0.555600 0.086533 165 0
+32 0.212133 0.447600 31 134
+K=4 H=64 B<=64 J_positive=165/165 J_median_us=0.741866 session_range=0.726800..0.770133 original_P_wins=147
+K=4 H=64 B<=16 J_positive=45/45 J_median_us=0.679733 session_range=0.599200..0.706933 original_P_wins=43
+K=3 H=64 B<=64 J_positive=88/90 J_median_us=0.433533 session_range=0.430667..0.444667 original_P_wins=30
+K=4 H=32 B<=64 J_positive=90/90 J_median_us=0.520467 session_range=0.509333..0.538867 original_P_wins=6
+Fig. 2 and synchronized comparison. graph12
+B original_min median max tuned_min median max (percent)
+1 10.460700 12.461832 14.458817 -9.895089 -8.338289 -5.775360
+2 10.347872 12.001547 12.910226 -10.468556 -8.813375 -6.739491
+4 11.419133 12.649664 13.636194 -9.101936 -8.691840 -7.500871
+8 10.280232 11.488563 12.506762 -8.878440 -7.380016 -5.682147
+9 -0.421978 0.872958 1.893483 -16.476524 -16.131423 -14.213468
+12 0.317151 1.527725 1.925716 -16.371838 -15.539043 -12.858560
+15 -0.533985 1.423265 2.242237 -15.350174 -14.223871 -11.921769
+16 6.035785 6.693194 8.007473 -11.096259 -10.018135 -8.598132
+17 -0.448958 1.460243 2.675104 -16.520897 -14.071213 -12.253329
+32 7.161284 7.845021 8.929037 -11.865557 -10.636549 -9.590672
+33 -0.672638 0.589217 3.125366 -16.591481 -13.659613 -9.943107
+40 0.169169 0.698031 3.328135 -15.818151 -13.601949 -9.566811
+both_winners_save_at_least_5pct_every_session=12/24
+C=1344 B=8 original_D original_P tuned_D tuned_P (us) 3.588480 3.192747 2.691173 2.899147
+Fig. 2 and synchronized comparison. sync
+both_winners_save_at_least_5pct_every_session=0/24
+C=1344 B=8 original_D original_P tuned_D tuned_P (us) 24.232325 23.755492 23.291658 23.638775
+Fig. 3. K=3 C=1792 H=64
+original D16=3.088427 D40=2.750453 P16=2.819760 P40=2.918560 (us)
+balance_pct=38.488305 gain_pct=3.589795 saved_us_at_38_62=10.209333 per_change_us=0.134333
+gain_pct at 0%,10%,...,100%: 0.000000 0.964951 1.906757 2.826240 3.503389 2.929544 2.351734 1.769916 1.184050 0.594092 0.000000
+tuned D16=2.455867 D40=2.563680 P16=2.820720 P40=2.858107 (us)
+gain_pct at 0%,10%,...,100%: 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000
+C=3584 B=48 tuned_P_wins=3/5 best_P_over_best_D_pct=1.899622
+C=3584 B=64 tuned_P_wins=5/5 best_P_over_best_D_pct=0.579898
